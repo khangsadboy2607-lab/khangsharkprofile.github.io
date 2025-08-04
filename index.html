@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tr Tuan Khangg - Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video autoplay muted loop id="bg-video">
+    <source src="https://www.youtube.com/watch?v=dr147S_qAZ" type="video/mp4">
+  </video>
+
+  <audio autoplay loop>
+    <source src="https://www.youtube.com/watch?v=0tFUfuEhh28&list=RD0tFUfuEhh28&start_radio=1" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <img src="avatar.jpg" alt="Avatar" class="avatar">
+    <h1>Tr Tuan Khangg</h1>
+    <p class="nickname">Nickname: khangshark123</p>
+    <p class="role">💻 Developer | Discord Bot Maker | Always Learning</p>
+
+    <div class="links">
+      <a href="mailto:khangsadboy2607@gmail.com">📧 Gmail</a>
+      <a href="https://www.facebook.com/tuan.khang.374463/" target="_blank">📘 Facebook</a>
+      <p>💬 Discord: <strong>khangshark123</strong></p>
+    </div>
+
+    <p class="footer">Profile make by khangshark123 🦈💢</p>
+  </div>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #1e1e2f, #121212);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+    #bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+    .container {
+      padding: 30px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+      z-index: 1;
+    }
+    .avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid #8a2be2;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 2rem;
+    }
+    .nickname {
+      color: #8a2be2;
+      margin-bottom: 10px;
+    }
+    .role {
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .links a {
+      color: #4ea1ff;
+      text-decoration: none;
+      display: block;
+      margin: 10px 0;
+    }
+    .links a:hover {
+      text-decoration: underline;
+    }
+    .footer {
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #cccccc;
+    }
+  </style>
+</body>
+</html>
